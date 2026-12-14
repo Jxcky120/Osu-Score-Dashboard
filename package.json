@@ -18,7 +18,7 @@
     "electron-forge": "^5.2.4",
     "electron-prebuilt-compile": "^8.2.0",
     "electron-squirrel-startup": "^1.0.0",
-    "osu-db-parser": "https://github.com/Jxcky120/osu-db-parser-fork.git",
+    "osu-db-parser": "https://github.com/Jxcky120/osu-parser-fork.git",
     "rosu-pp-js": "^2.0.0"
   },
   "devDependencies": {
